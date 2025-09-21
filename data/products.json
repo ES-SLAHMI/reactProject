@@ -1,0 +1,159 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": {
+        "ar": "جلابة قطع واسعة من الكتان",
+        "fr": "Djellaba Coupe Large En Lin",
+        "en": "Wide Cut Linen Djellaba"
+      },
+      "price": 890,
+      "currency": "DH",
+      "images": [
+        "/images/djellaba-linen-wide.jpg",
+        "/images/djellaba-linen-wide.jpg",
+        "/images/djellaba-linen-wide.jpg",
+        "/images/djellaba-linen-wide.jpg"
+      ],
+      "description": {
+        "ar": "جلابة أنيقة من الكتان الطبيعي بقطع واسعة مريحة مع تطريز تقليدي جميل",
+        "fr": "Djellaba élégante en lin naturel avec une coupe large confortable et de beaux détails brodés traditionnels",
+        "en": "Elegant natural linen djellaba with comfortable wide cut and beautiful traditional embroidered details"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 5,
+        "M": 8,
+        "L": 12,
+        "XL": 3
+      },
+      "category": "djellaba",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "name": {
+        "ar": "جلابة تيكل مغربية",
+        "fr": "Djellaba Tikl Marocaine",
+        "en": "Moroccan Tikl Djellaba"
+      },
+      "price": 1200,
+      "currency": "DH",
+      "images": ["/images/djellaba-tikl-gold.jpg", "/images/djellaba-tikl-gold.jpg"],
+      "description": {
+        "ar": "جلابة تيكل مغربية تقليدية بتطريز ذهبي فاخر",
+        "fr": "Djellaba tikl marocaine traditionnelle avec broderie dorée luxueuse",
+        "en": "Traditional Moroccan tikl djellaba with luxurious gold embroidery"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 3,
+        "M": 6,
+        "L": 4,
+        "XL": 2
+      },
+      "category": "djellaba",
+      "featured": true
+    },
+    {
+      "id": "3",
+      "name": {
+        "ar": "قفطان أزرق داكن",
+        "fr": "Djellaba Bleu Marine",
+        "en": "Navy Blue Djellaba"
+      },
+      "price": 950,
+      "currency": "DH",
+      "images": ["/images/djellaba-navy-blue.jpg"],
+      "description": {
+        "ar": "قفطان أزرق داكن أنيق مع تفاصيل فضية",
+        "fr": "Djellaba bleu marine élégante avec détails argentés",
+        "en": "Elegant navy blue djellaba with silver details"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 4,
+        "M": 7,
+        "L": 5,
+        "XL": 3
+      },
+      "category": "djellaba",
+      "featured": true
+    },
+    {
+      "id": "4",
+      "name": {
+        "ar": "قفطان بيج كلاسيكي",
+        "fr": "Caftan Beige Classique",
+        "en": "Classic Beige Caftan"
+      },
+      "price": 1150,
+      "currency": "DH",
+      "images": ["/images/caftan-beige-classic.jpg"],
+      "description": {
+        "ar": "قفطان بيج كلاسيكي بأنماط تقليدية",
+        "fr": "Caftan beige classique avec motifs traditionnels",
+        "en": "Classic beige caftan with traditional patterns"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 6,
+        "M": 9,
+        "L": 7,
+        "XL": 4
+      },
+      "category": "caftan",
+      "featured": true
+    },
+    {
+      "id": "5",
+      "name": {
+        "ar": "قفطان بورجوندي فاخر",
+        "fr": "Caftan Bordeaux Luxueux",
+        "en": "Luxury Burgundy Caftan"
+      },
+      "price": 1350,
+      "currency": "DH",
+      "images": ["/images/kaftan-burgundy.jpg"],
+      "description": {
+        "ar": "قفطان بورجوندي فاخر مع تطريز معقد وتفاصيل ذهبية",
+        "fr": "Caftan bordeaux luxueux avec broderie complexe et détails dorés",
+        "en": "Luxury burgundy caftan with intricate embroidery and gold details"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 2,
+        "M": 5,
+        "L": 8,
+        "XL": 3
+      },
+      "category": "caftan",
+      "featured": true
+    },
+    {
+      "id": "6",
+      "name": {
+        "ar": "جلابة بيضاء أنيقة",
+        "fr": "Djellaba Blanche Élégante",
+        "en": "Elegant White Djellaba"
+      },
+      "price": 780,
+      "currency": "DH",
+      "images": ["/images/djellaba-white-elegant.jpg"],
+      "description": {
+        "ar": "جلابة بيضاء أنيقة مع تطريز رقيق وتفاصيل فضية",
+        "fr": "Djellaba blanche élégante avec broderie délicate et détails argentés",
+        "en": "Elegant white djellaba with delicate embroidery and silver details"
+      },
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": {
+        "S": 7,
+        "M": 10,
+        "L": 6,
+        "XL": 4
+      },
+      "category": "djellaba",
+      "featured": true
+    }
+  ]
+}

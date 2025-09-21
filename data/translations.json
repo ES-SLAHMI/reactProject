@@ -1,0 +1,131 @@
+{
+  "ar": {
+    "nav": {
+      "home": "الرئيسية",
+      "women": "نساء",
+      "men": "رجال",
+      "search": "بحث",
+      "cart": "السلة",
+      "account": "الحساب"
+    },
+    "product": {
+      "addToCart": "أضف إلى السلة",
+      "selectSize": "اختر المقاس",
+      "sizeGuide": "دليل المقاسات",
+      "description": "الوصف",
+      "details": "التفاصيل",
+      "price": "السعر",
+      "inStock": "متوفر",
+      "outOfStock": "غير متوفر",
+      "quantity": "الكمية"
+    },
+    "cart": {
+      "title": "سلة التسوق",
+      "empty": "السلة فارغة",
+      "total": "المجموع",
+      "checkout": "الدفع",
+      "remove": "إزالة",
+      "continue": "متابعة التسوق"
+    },
+    "payment": {
+      "title": "الدفع",
+      "card": "بطاقة ائتمان",
+      "mobile": "دفع عبر الهاتف",
+      "transfer": "تحويل بنكي",
+      "confirm": "تأكيد الطلب"
+    },
+    "footer": {
+      "about": "حول كنوز",
+      "contact": "اتصل بنا",
+      "shipping": "الشحن",
+      "returns": "الإرجاع",
+      "privacy": "الخصوصية"
+    }
+  },
+  "fr": {
+    "nav": {
+      "home": "Accueil",
+      "women": "Femme",
+      "men": "Homme",
+      "search": "Rechercher",
+      "cart": "Panier",
+      "account": "Compte"
+    },
+    "product": {
+      "addToCart": "Ajouter au panier",
+      "selectSize": "Choisir la taille",
+      "sizeGuide": "Guide des tailles",
+      "description": "Description",
+      "details": "Détails du produit",
+      "price": "Prix",
+      "inStock": "En stock",
+      "outOfStock": "Rupture de stock",
+      "quantity": "Quantité"
+    },
+    "cart": {
+      "title": "Panier",
+      "empty": "Votre panier est vide",
+      "total": "Total",
+      "checkout": "Commander",
+      "remove": "Supprimer",
+      "continue": "Continuer les achats"
+    },
+    "payment": {
+      "title": "Paiement",
+      "card": "Carte bancaire",
+      "mobile": "Paiement mobile",
+      "transfer": "Virement bancaire",
+      "confirm": "Confirmer la commande"
+    },
+    "footer": {
+      "about": "À propos de Kounouz",
+      "contact": "Contact",
+      "shipping": "Livraison",
+      "returns": "Retours",
+      "privacy": "Confidentialité"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "women": "Women",
+      "men": "Men",
+      "search": "Search",
+      "cart": "Cart",
+      "account": "Account"
+    },
+    "product": {
+      "addToCart": "Add to Cart",
+      "selectSize": "Select Size",
+      "sizeGuide": "Size Guide",
+      "description": "Description",
+      "details": "Product Details",
+      "price": "Price",
+      "inStock": "In Stock",
+      "outOfStock": "Out of Stock",
+      "quantity": "Quantity"
+    },
+    "cart": {
+      "title": "Shopping Cart",
+      "empty": "Your cart is empty",
+      "total": "Total",
+      "checkout": "Checkout",
+      "remove": "Remove",
+      "continue": "Continue Shopping"
+    },
+    "payment": {
+      "title": "Payment",
+      "card": "Credit Card",
+      "mobile": "Mobile Payment",
+      "transfer": "Bank Transfer",
+      "confirm": "Confirm Order"
+    },
+    "footer": {
+      "about": "About Kounouz",
+      "contact": "Contact",
+      "shipping": "Shipping",
+      "returns": "Returns",
+      "privacy": "Privacy"
+    }
+  }
+}
